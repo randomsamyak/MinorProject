@@ -3,7 +3,117 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Samyak's Portfolio</title>
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+body{
+    background:#0f1117;
+    color:#f5f5f5;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    padding:40px;
+}
+
+/* Navigation */
+header{
+    margin-bottom:60px;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:25px;
+    list-style:none;
+}
+
+nav a{
+    color:#d1d5db;
+    text-decoration:none;
+    padding:10px 18px;
+    border-radius:10px;
+    transition:0.3s ease;
+}
+
+nav a:hover{
+    background:#1f2937;
+    color:white;
+}
+
+/* Hero Section */
+main{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex:1;
+}
+
+#hero{
+    width:100%;
+    max-width:800px;
+    background:#161b22;
+    border:1px solid #2d333b;
+    border-radius:18px;
+    padding:50px;
+    text-align:center;
+}
+
+#hero h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+#hero p{
+    margin:18px 0;
+    line-height:1.7;
+    color:#c9d1d9;
+}
+
+#hero h3{
+    margin:25px 0;
+}
+
+mark{
+    background: rgba(37, 99, 235, 0.15);
+    border: 1px solid rgba(59, 130, 246, 0.35);
+    color: #93c5fd;
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+
+/* Button */
+#hero a{
+    display:inline-block;
+    margin-top:20px;
+    text-decoration:none;
+    background:#2563eb;
+    color:white;
+    padding:12px 28px;
+    border-radius:10px;
+    transition:0.3s ease;
+}
+
+#hero a:hover{
+    background:#1d4ed8;
+    transform:translateY(-2px);
+}
+
+/* Footer */
+footer{
+    margin-top:50px;
+    text-align:center;
+    color:#9ca3af;
+}
+</style>
 </head>
 <body>
     <header>
@@ -20,10 +130,8 @@
 
     <main>
     <section id="hero">
-            <h1>Hello! This is Samyak</h1>
+            <h1>Hello! This is <mark>Samyak</mark></h1>
             <p>I am a student, yet to be engineer(<em>possible chance of unemployment</em>) ,thinker(<em>over</em>)</p>
-    
-            <h3><mark>Peace Out Fellas!!!</mark></h3>
 
             <p>Explore this site to learn about my skills, my journey and the projects i have built</p>
             <a href="projects.html">View My Work</a>
