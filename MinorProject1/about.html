@@ -5,8 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 <style>
-
-*{
+    *{
     margin:0;
     padding:0;
     box-sizing:border-box;
@@ -57,28 +56,32 @@ main{
     flex:1;
 }
 
-#hero{
+main section{
     width:100%;
-    max-width:800px;
+    max-width:900px;
     background:#161b22;
     border:1px solid #2d333b;
     border-radius:18px;
     padding:50px;
-    text-align:center;
 }
 
-#hero h1{
+main section h1{
     font-size:3rem;
     margin-bottom:20px;
 }
 
-#hero p{
+main section p{
     margin:18px 0;
     line-height:1.7;
     color:#c9d1d9;
 }
 
-#hero h3{
+main section h2{
+    margin-top: 30px;
+    margin-bottom: 12px;
+}
+
+main section h3{
     margin:25px 0;
 }
 
@@ -90,8 +93,17 @@ mark{
     border-radius: 8px;
 }
 
+main section ul{
+    margin-left:20px;
+    margin-top:10px;
+}
+
+main section li{
+    margin:10px 0;
+}
+
 /* Button */
-#hero a{
+main section a{
     display:inline-block;
     margin-top:20px;
     text-decoration:none;
@@ -102,7 +114,7 @@ mark{
     transition:0.3s ease;
 }
 
-#hero a:hover{
+main section a:hover{
     background:#1d4ed8;
     transform:translateY(-2px);
 }
@@ -129,19 +141,34 @@ footer{
     </header>
 
     <main>
-    <section id="hero">
-            <h1>Hello! This is <mark>Samyak</mark></h1>
-            <p>I am a student, yet to be engineer(<em>possible chance of unemployment</em>) ,thinker(<em>over</em>)</p>
+        <section>
+            <h1>About Me</h1>
+            
+            <h3>Honestly... It feels <strong>GREAT</strong> studying here at Unlox</h3>
+            <p>Being able to study here at <mark>Unlox</mark> really feels like bliss.<br>
+            It is one of the steps I took to help improve myself and get
+            something <em>fruitful</em> out of my life during my summer breaks apart
+            from just college studies.<br> I really hope this turns out to be yet
+            another great experience.</p>
 
-            <p>Explore this site to learn about my skills, my journey and the projects i have built</p>
-            <a href="projects.html">View My Work</a>
-    </section>
+            <h2>My Education</h2>
+            <ul>
+                <li><strong>Name</strong> - Samyak Kamble</li>
+                <li><strong>College</strong> - IIIT Pune(2025-29)</li>
+                <li><strong>Web Development Bootcamp</strong> - Unlox Academy(2026)</li>
+            </ul>
+
+            <h2>Interests and Hobbies</h2>
+            <p>I love to code, but when I am not coding, you can find me reading tech articles,<br>
+               passionately driving around the city, playing video games, enjoying badminton and<br>
+               experimenting with open-source tools</p>
+        </section>
     </main>
 
     <br><br><br>
     <footer>
-        <p>&copy; All Rights Reserved. 2026 Samyak Kamble. Built from Scratch with HTML5</p>
+        <p>
+            &copy; All Rights Reserved. 2026 Samyak Kamble. Built from Scratch with HTML5
+        </p>
     </footer>
-    
 </body>
-</html>
